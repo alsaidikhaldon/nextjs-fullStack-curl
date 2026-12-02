@@ -20,7 +20,7 @@ const Feed = () => {
   const [searchText, setSearchText] = useState("");
   const [posts, setPosts] = useState([])
 
-  const handleSearchChange = (e) => { console.log( "input :" + e )};
+  const handleSearchChange = (e) => {};
 
   useEffect( () => {
     const fetchPost = async () => {
